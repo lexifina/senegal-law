@@ -1,0 +1,3 @@
+# Article 24
+
+Toute personne a droit au repos et aux loisirs et notamment à une limitation raisonnable de la durée du travail et à des congés payés périodiques.
