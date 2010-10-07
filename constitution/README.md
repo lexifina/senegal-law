@@ -30,3 +30,5 @@ Intitulés :
 - TITRE X – DE LA HAUTE COUR DE JUSTICE (avant article 99)
 - TITRE XI – DES COLLECTIVITES TERRITORIALES (avant article 102)
 - TITRE XII – DE LA REVISION (avant article 103)
+
+- `notes.json`, key `ratified_instruments`: the United Nations human rights treaties and complaint procedures Senegal has ratified or accepted (OHCHR treaty body database), for the Preamble's adherence to the instruments adopted by the United Nations; written by `tools/constitution/ratifications.py`. The texts the Preamble names are under `international/` and `foreign/france/`.
