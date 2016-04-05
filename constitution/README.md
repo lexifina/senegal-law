@@ -32,3 +32,4 @@ Intitulés :
 - TITRE XII – DE LA REVISION (avant article 103)
 
 - `notes.json`, key `ratified_instruments`: the United Nations human rights treaties and complaint procedures Senegal has ratified or accepted (OHCHR treaty body database), for the Preamble's adherence to the instruments adopted by the United Nations; written by `tools/constitution/ratifications.py`. The texts the Preamble names are under `international/` and `foreign/france/`.
+- `notes.json`, keys `status` and `notes`: Title XIII (articles 104-108, transitional provisions) repealed by article 5 of loi constitutionnelle n° 2016-10, as the Conseil constitutionnel's text notes; written by `tools/constitution/status.py`.
