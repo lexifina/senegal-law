@@ -1,6 +1,20 @@
 {
-  "status": [],
-  "notes": [],
+  "status": [
+    {
+      "provision": "Articles 104 à 108 (Titre XIII, Dispositions transitoires)",
+      "state": "repealed",
+      "by": "Loi constitutionnelle n° 2016-10 du 5 avril 2016, article 5",
+      "date": "2016-04-05",
+      "source": "https://conseilconstitutionnel.sn/la-constitution/"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Titre XIII, Dispositions transitoires",
+      "note": "Article 5 de la loi constitutionnelle n° 2016-10 du 5 avril 2016 portant révision de la Constitution (JORS, numéro spécial 6926 du 07 avril 2016, p. 505), article abrogeant les articles 104 à 108 de la Constitution.",
+      "source": "https://conseilconstitutionnel.sn/la-constitution/"
+    }
+  ],
   "ratified_instruments": {
     "provision": "Préambule : adhésion « aux instruments internationaux adoptés par l'Organisation des Nations Unies et l'Organisation de l'Unité africaine »",
     "scope": "United Nations human rights treaties and complaint procedures (OHCHR treaty body database); instruments of the Organisation of African Unity / African Union not listed",
