@@ -19,7 +19,4 @@ PROCLAME :
 – l'égal accès de tous les citoyens aux services publics ;
 – le rejet et l'élimination, sous toutes leurs formes, de l'injustice, des inégalités et des discriminations ;
 – la volonté du Sénégal d'être un Etat moderne qui fonctionne selon le jeu loyal et équitable entre une majorité qui gouverne et une opposition démocratique, et un Etat qui reconnaît cette opposition comme un pilier fondamental de la démocratie et un rouage indispensable au bon fonctionnement du mécanisme démocratique ;
-APPROUVE ET ADOPTE LA PRESENTE
-CONSTITUTION DONT LE PREAMBULE
-EST PARTIE INTEGRANTE.
-Constitution du Sénégal
+APPROUVE ET ADOPTE LA PRESENTE CONSTITUTION DONT LE PREAMBULE EST PARTIE INTEGRANTE.
