@@ -1,0 +1,3 @@
+# Loi n° 2021-03 du 12 janvier 2021 portant ratification de l'ordonnance n° 006-2020 du 15 mai 2020 portant aggravation des sanctions aux violations des dispositions prises dans le secteur des transports terrestres pour lutter contre la pandémie du COVID-19, prise en application de la loi d'habilitation n° 2020-13 du 02 avril 2020, habilitant le Président de la République à prendre, par ordonnances, des mesures relevant du domaine de la loi pour faire face à la pandémie du Covid-19 et autorisant la prorogation de l'état d'urgence
+
+Publié au JO n° 7398 du 2021-01-30. Texte tel que publié; source: <https://www.vie-publique.sn/docs/bd2d195a-377e-48d8-a8de-6d60c9e3dc73/JO-7398-du-30-janvier-2021.pdf>
