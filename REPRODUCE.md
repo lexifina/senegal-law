@@ -78,5 +78,5 @@ Codes held:
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 No model wrote, translated or corrected legal text; parsing is rule-based.
