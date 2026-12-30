@@ -32,7 +32,6 @@ from Internet Archive captures (one capture per page, via the shared archive.org
 - The Constitution is held as enacted in 2001; its revisions are held as enacted in `lois/` (2003 to 2016), not yet
   applied to the articles. The Conseil constitutionnel's consolidated text interleaves editorial notes and quotation
   marks with the text, with no clean copy to check a de-annotation against.
-- It was not read.
 
 Held from the Journal officiel archive (by reason):
 - 132: notice or unclassified
